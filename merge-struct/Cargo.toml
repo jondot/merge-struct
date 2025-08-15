@@ -17,7 +17,8 @@ serde = "1"
 serde_json = "1"
 
 [dev-dependencies]
-insta = { version = "1.17.1", features = ["backtrace", "redactions"] }
+insta = { version = "1.39", features = ["redactions", "yaml"] }
 pretty_assertions = "1"
+serde = {version = "1", features = ["derive"]}
 # rstest = "^0.14.0"
 # serial_test = "0.4.0"
